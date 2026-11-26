@@ -2,4 +2,4 @@
 
 Официальные релизы UniInstagram для Windows.
 
-Установщики и архивы доступны в разделе [Releases](https://github.com/tehnoway/UniInsta/releases).
+Установщики и архивы доступны в разделе [Releases](https://github.com/tehnoway/uniinsta/releases).
